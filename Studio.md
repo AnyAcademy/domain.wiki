@@ -2,6 +2,10 @@
 
 ## Responsive content support
 
+## Light mode / dark mode support
+
+## Accessibility
+
 ## Web technologies to help: HTML and Markdown
 
 ## Advanced but easy design: *TeX*
@@ -13,5 +17,7 @@
 #### Requesting limit increase from the platform administration
 
 #### Requesting limit increase from the organisation
+
+## Content preview
 
 # Underwriting / approval process
